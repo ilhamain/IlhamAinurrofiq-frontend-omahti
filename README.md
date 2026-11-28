@@ -13,7 +13,7 @@ Project slicing desain website landing page **OmahFE** dari Figma menggunakan **
 - **Portfolio Show More / Show Less:** Tombol interaktif pada bagian *Portofolio* untuk menampilkan dan menyembunyikan kartu portofolio tambahan.
 - **FAQ Accordion:** Setiap pertanyaan di bagian *FAQ* dapat diklik untuk membuka dan menutup kotak jawabannya.
 - **Testimonial Slider & Animasi:** Tombol panah kiri dan kanan pada bagian *Testimonial* untuk menggeser kartu satu per satu dilengkapi animasi transisi yang halus.
-- **Validasi Form Contact Us:** Pengecekan input pada bagian *Contact Us* agar seluruh kolom (nama depan, nama belakang, format email, dan pesan) terisi dengan benar sebelum dikirim, disertai notifikasi status.
+- **Validasi Form Contact Us:** Pengecekan input pada bagian *Contact* agar seluruh kolom (nama depan, nama belakang, format email, dan pesan) terisi dengan benar sebelum dikirim, disertai notifikasi status.
 
 ---
 
