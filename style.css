@@ -16,14 +16,6 @@
   --font-inter: "Inter", sans-serif;
   --font-mystery: "Mystery Quest", cursive;
   --font-scotch: "Scotch Text Compressed", serif;
-
-  --bg-cream: #f5f2ed;
-  --bg-blue-nav: #83a8cc;
-  --bg-pink-soft: #fcd5d1;
-  --bg-blue-soft: #bfd5e8;
-  --bg-navy: #84ADCE;
-  --accent-orange: #f45b3d;
-  --text-dark: #2c2c2c;
 }
 
 * {
@@ -37,9 +29,7 @@ html {
 }
 
 body {
-  font-family: var(--font-inter);
-  color: var(--text-dark);
-  background-color: var(--bg-cream);
+  font-family: "Inter", sans-serif;
   line-height: 1.6;
 }
 
@@ -109,9 +99,9 @@ ul {
 }
 
 .btn-signin {
-  background-color: #d7cec7;
-  color: #0f1c26; 
-  border: 1px solid #0f1c26;
+  background-color: #D7CEC7;
+  color: #0F1C26; 
+  border: 1px solid #0F1C26;
   padding: 8px 14px;
   font-size: 14px;
   font-weight: 500;
@@ -122,8 +112,8 @@ ul {
 }
 
 .btn-signup {
-  background-color: #6699c1;
-  color: #ffffff;
+  background-color: #6699C1;
+  color: #FFFFFF;
   border: none;
   padding: 8px 14px;
   font-size: 14px;
@@ -198,7 +188,7 @@ ul {
 }
 
 .about {
-  background-color: #f5f2ed; 
+  background-color: #F5F2ED; 
   text-align: center;
 }
 
@@ -210,7 +200,7 @@ ul {
     rgba(132, 173, 206, 0.15) 45%,
     rgba(254, 213, 206, 0) 100%
   ),
-  #fed5ce;
+  #FED5CE;
   border-top-left-radius: 50% 100%;
   border-top-right-radius: 50% 100%;
   display: flex;
@@ -239,12 +229,11 @@ ul {
 .about-main {
   background: radial-gradient(
       ellipse 52% 60% at 50% 48%,
-      #f89c8e 0%,
-      #fed5ce 75%
+      #FEAA9D 0%,
+      #FED5CE 75%
     ),
-    #fed5ce;
-  padding: 20px 0 72px;
-  border-bottom: 1px solid #2c2c2c; 
+    #FED5CE;
+  padding: 20px 0 72px; 
 }
 
 .about-box {
@@ -255,14 +244,14 @@ ul {
   font-family: var(--font-scotch);
   font-size: 48px;
   font-weight: bold;
-  color: #f82a0c;
+  color: #ED2304;
   margin-bottom: 16px;
 }
 
 .about-desc {
   font-size: 13px;
   line-height: 1.55;
-  color: #2c2c2c;
+  color: #41372E;
   margin-bottom: 28px;
 }
 
@@ -283,20 +272,20 @@ ul {
   font-size: 34px;
   font-weight: 700;
   line-height: 1.15;
-  color: #5c140a; 
+  color: #831302; 
 }
 
 .stat-label {
   font-size: 12px;
-  color: #3d3530;
+  color: #5B4C40;
 }
 
 .btn-about {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background-color: #5c140a;
-  color: #ffffff;
+  background-color: #600E01;
+  color: #FFFFFF;
   padding: 10px 22px;
   border-radius: 6px;
   font-size: 13px;
@@ -314,9 +303,9 @@ ul {
 }
 
 .portfolio {
-  background-color: #c2d7e8;
+  background-color: #C2D6E6;
   padding: 64px 0 72px;
-  border-bottom: 1px solid #2c2c2c;
+  border-bottom: 1px solid #000000;
 }
 
 .portfolio .container {
@@ -327,14 +316,14 @@ ul {
   font-family: var(--font-scotch);
   font-size: 40px;
   font-weight: bold;
-  color: #4a4a4a;
+  color: #4A4A4A;
   margin-bottom: 28px;
 }
 
 .portfolio h2 span {
   font-family: var(--font-mystery);
   font-weight: 400;
-  color: #f45b3d;
+  color: #FB3719;
 }
 
 .portfolio-grid {
@@ -349,7 +338,7 @@ ul {
   width: calc((100% - 60px) / 4); 
   aspect-ratio: 3 / 4; 
   overflow: hidden;
-  background-color: #16242f;
+  background-color: #0F1C26;
 }
 
 .portfolio-card img {
@@ -369,8 +358,8 @@ ul {
   inset: 0;
   background: linear-gradient(
     to top,
-    rgba(14, 24, 33, 0.92) 0%,
-    rgba(14, 24, 33, 0) 45%
+    rgba(15, 28, 38, 0.92) 0%,
+    rgba(15, 28, 38, 0) 45%
   );
   pointer-events: none;
 }
@@ -384,7 +373,7 @@ ul {
   text-align: center;
   font-family: var(--font-mystery);
   font-size: 18px;
-  color: #ffffff;
+  color: #C2D6E6;
 }
 
 .extra-card {
@@ -401,16 +390,16 @@ ul {
   justify-content: center;
   gap: 8px;
   margin: 36px auto 0;
-  background-color: #f45b3d;
-  color: #ffffff;
-  border: none;
+  background-color: #FC563C;
+  color: #F4F1EF;
+  border: 1px solid #2C2C2C;
   padding: 10px 22px;
   border-radius: 3px;
   font-family: var(--font-inter);
   font-size: 14px;
   font-weight: 500;
   cursor: pointer;
-  box-shadow: 2px 2px 0px #2c2c2c;
+  box-shadow: 0px 1.68px 3.35px 0px rgba(16, 24, 40, 0.05);
   transition: transform 0.15s;
 }
 
@@ -429,9 +418,9 @@ ul {
 }
 
 .testimonials {
-  background-color: #f5f2ed;
+  background-color: #F4F1EF;
   padding: 64px 0 72px;
-  border-bottom: 1px solid #2c2c2c;
+  border-bottom: 1px solid #000000;
 }
 
 .testimonials .container {
@@ -442,15 +431,21 @@ ul {
   font-family: var(--font-scotch);
   font-size: 42px;
   font-weight: bold;
-  color: #6d5c4d; 
+  color: #746152; 
   text-align: center;
   margin-bottom: 40px;
 }
 
-.testimonials h2 span {
+.testimonials h2 .omah {
   font-family: var(--font-inter);
   font-weight: 700;
-  color: #f82a0c;
+  color: #746152;
+}
+
+.testimonials h2 .fe {
+  font-family: var(--font-inter);
+  font-weight: 700;
+  color: #ED2304;
 }
 
 .testimonial-wrapper {
@@ -525,17 +520,17 @@ ul {
 }
 
 .testimonial-card.pink-card {
-  background-color: #fcdad6;
+  background-color: #FED5CE;
 }
 
 .testimonial-card.blue-card {
-  background-color: #c5dbed;
+  background-color: #C2D6E6;
 }
 
 .testimonial-photo {
   width: 100%;
   height: 205px;
-  background-color: #a89989;
+  background-color: #B3A294;
   overflow: hidden;
 }
 
@@ -547,7 +542,7 @@ ul {
 
 .testimonial-body {
   padding: 16px 14px 20px;
-  color: #786a5e;
+  color: #8D7664;
 }
 
 .testimonial-body h3 {
@@ -567,16 +562,15 @@ ul {
 }
 
 .faq {
-  background-color: #fed5ce; 
+  background-color: #FED5CE; 
   padding: 64px 0 80px;
-  border-bottom: 1px solid #2c2c2c;
 }
 
 .faq h2 {
   font-family: var(--font-scotch);
   font-size: 48px;
   font-weight: bold;
-  color: #f82a0c;
+  color: #FB3719;
   text-align: center;
   margin-bottom: 50px; 
 }
@@ -584,11 +578,11 @@ ul {
 .faq-list {
   max-width: 680px;
   margin: 0 auto;
-  border-top: 1px solid #2c2c2c;
+  border-top: 1px solid #000000;
 }
 
 .faq-item {
-  border-bottom: 1px solid #2c2c2c;
+  border-bottom: 1px solid #000000;
 }
 
 .faq-question {
@@ -602,7 +596,7 @@ ul {
   gap: 16px;
   font-family: var(--font-inter);
   font-size: 13px;
-  color: #3d3530;
+  color: #41372E;
   text-align: left;
   cursor: pointer;
 }
@@ -615,12 +609,12 @@ ul {
 
 .faq-answer {
   display: none;
-  background-color: #ffffff;
-  border-top: 1px solid #2c2c2c;
+  background-color: #FFFFFF;
+  border-top: 1px solid #000000;
   padding: 22px 64px 26px;
   font-size: 12px;
   line-height: 1.55;
-  color: #3d3530;
+  color: #41372E;
 }
 
 .faq-item.active .faq-answer {
@@ -630,7 +624,7 @@ ul {
 .contact {
   background-color: #234158; 
   padding: 84px 0 92px;
-  color: #ffffff;
+  color: #F4F1EF;
 }
 
 .contact .container {
@@ -653,14 +647,14 @@ ul {
   font-size: 40px;
   font-weight: 400;
   line-height: 1.35;
-  color: #ffffff;
+  color: #F4F1EF;
   margin-bottom: 24px;
 }
 
 .contact-info p {
   font-size: 13px;
   line-height: 1.65;
-  color: #e2e8f0;
+  color: #F4F1EF;
 }
 
 .contact-form {
@@ -673,7 +667,7 @@ ul {
   font-family: var(--font-scotch);
   font-size: 42px;
   font-weight: bold;
-  color: #ffffff;
+  color: #F4F1EF;
   margin-bottom: 20px;
 }
 
@@ -692,25 +686,25 @@ ul {
 
 .form-group label {
   font-size: 13px;
-  color: #e2e8f0;
+  color: #F4F1EF;
 }
 
 .form-group input,
 .form-group textarea {
   width: 100%;
-  background-color: #f5f2ed;
+  background-color: #F4F1EF;
   border: none;
   border-radius: 5px;
   padding: 11px 14px;
   font-family: var(--font-inter);
   font-size: 12.5px;
-  color: #2c2c2c;
+  color: #333333;
   outline: none;
 }
 
 .form-group input::placeholder,
 .form-group textarea::placeholder {
-  color: #8c8782;
+  color: rgba(51, 51, 51, 0.8);;
 }
 
 .form-group textarea {
@@ -723,8 +717,8 @@ ul {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background-color: #f45b3d;
-  color: #ffffff;
+  background-color: #FC563C;
+  color: #E8E8E8;
   border: none;
   border-radius: 5px;
   padding: 9px 18px;
@@ -753,17 +747,17 @@ ul {
 }
 
 .form-feedback.error {
-  color: #fca5a5; 
+  color: #FCA5A5; 
 }
 
 .form-feedback.success {
-  color: #86efac; 
+  color: #86EFAC; 
 }
 
 .footer {
-  background-color: #84adce;
+  background-color: #84ADCE;
   padding: 64px 0 48px;
-  color: #333333;
+  color: #41372E;
 }
 
 .footer .container {
@@ -786,7 +780,7 @@ ul {
 .footer-brand p {
   font-size: 16px; 
   line-height: 1.5;
-  color: #333333;
+  color: #41372E;
 }
 
 .footer-links {
@@ -800,7 +794,7 @@ ul {
   font-family: var(--font-scotch);
   font-size: 26px; 
   font-weight: bold;
-  color: #2c2c2c;
+  color: #41372E;
   margin-bottom: 20px;
 }
 
@@ -812,7 +806,7 @@ ul {
 
 .footer-links a {
   font-size: 19px; 
-  color: #333333;
+  color: #41372E;
   transition: opacity 0.2s;
 }
 
@@ -848,7 +842,7 @@ ul {
 
 .footer-copy {
   font-size: 22px; 
-  color: #333333;
+  color: #41372E;
 }
 
 @media (max-width: 1024px) {
