@@ -2,8 +2,8 @@
 
 Project slicing desain website landing page **OmahFE** dari Figma menggunakan **Vanilla HTML, CSS, dan JavaScript** untuk penugasan Open Recruitment Frontend OmahTI UGM 2026/2027.
 
-**Nama:** Ilham Ainur Rofiq
-**NIM:** [Isi NIM Kamu di Sini]
+**Nama:** Ilham Ainurrofiq
+**NIM:** 26/576910/PA/24113
 
 ---
 
