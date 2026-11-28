@@ -3,7 +3,6 @@
 Project slicing desain website landing page **OmahFE** dari Figma menggunakan **Vanilla HTML, CSS, dan JavaScript** untuk penugasan Open Recruitment Frontend OmahTI UGM 2026/2027.
 
 **Nama:** Ilham Ainurrofiq
-
 **NIM:** 26/576910/PA/24113
 
 ---
@@ -28,4 +27,5 @@ Project slicing desain website landing page **OmahFE** dari Figma menggunakan **
 
 ## Cara Menjalankan
 
-Buka file `index.html` secara langsung melalui browser (Google Chrome, Microsoft Edge, dll.) atau jalankan menggunakan extension **Live Server** di VS Code.
+Buka file `index.html` secara langsung melalui browser (Google Chrome, Microsoft Edge, dll.) atau melalui link berikut
+https://ilhamain.github.io/IlhamAinurrofiq-frontend-omahti/
